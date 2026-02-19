@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Makanan</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Pesan Makanan</h2>
+
+    <form action="/pesan" method="POST">
+        <input type="text" name="nama" placeholder="Nama" required>
+        <input type="text" name="makanan" placeholder="Makanan" required>
+        <button type="submit">Pesan</button>
+    </form>
+
+    <a href="/login" class="btn-admin">Login Admin</a>
+</div>
+
+</body>
+</html>

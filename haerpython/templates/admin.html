@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Daftar Pesanan</h2>
+
+    <table>
+        <tr>
+            <th>Nama</th>
+            <th>Makanan</th>
+            <th>Aksi</th>
+        </tr>
+
+        {% for item in data %}
+        <tr>
+            <td>{{ item.nama }}</td>
+            <td>{{ item.makanan }}</td>
+            <td>
+                <a href="/hapus/{{ item._id }}" class="btn-delete">Hapus</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <a href="/logout" class="btn-logout">Logout</a>
+</div>
+
+</body>
+</html>
